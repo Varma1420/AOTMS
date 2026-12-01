@@ -120,6 +120,9 @@ export default function Navbar({ cartCount, onOpenCart, onNavigate, activeView }
           <a href="#craft" onClick={(e) => handleLinkClick(e, 'craft')}>
             Our Craft
           </a>
+          <a href="#qr-access" onClick={(e) => handleLinkClick(e, 'qr-access')}>
+            Scan QR
+          </a>
           <a href="#contact" onClick={(e) => handleLinkClick(e, 'contact')}>
             Contact
           </a>

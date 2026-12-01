@@ -42,6 +42,15 @@ export default function Footer({ onNavigate }) {
             Our Craft
           </a>
           <a
+            href="#qr-access"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('home', 'qr-access');
+            }}
+          >
+            Scan QR
+          </a>
+          <a
             href="#contact"
             onClick={(e) => {
               e.preventDefault();

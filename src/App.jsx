@@ -4,6 +4,7 @@ import ScrollytellingStage from './components/ScrollytellingStage';
 import IngredientsSection from './components/IngredientsSection';
 import CraftSection from './components/CraftSection';
 import MenuSection from './components/MenuSection';
+import QrAccessSection from './components/QrAccessSection';
 import ContactSection from './components/ContactSection';
 import CheckoutDrawer from './components/CheckoutDrawer';
 import Footer from './components/Footer';
@@ -121,6 +122,7 @@ export default function App() {
           onOpenCheckout={handleOpenCheckout}
           cartCount={totalItems}
         />
+        <QrAccessSection />
         <ContactSection />
       </main>
 
