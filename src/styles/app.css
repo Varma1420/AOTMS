@@ -749,10 +749,14 @@
   color: var(--gold-highlight);
 }
 
+.bb-menu .bb-container {
+  max-width: 1320px;
+}
+
 .bb-menu-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .bb-menu-card {
@@ -827,7 +831,7 @@
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 22px 24px 24px;
+  padding: 18px 20px 20px;
 }
 
 .bb-menu-card-top {
@@ -1572,6 +1576,10 @@
    RESPONSIVE BREAKPOINTS
    ========================================================= */
 @media (max-width: 1179px) {
+  .bb-menu-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .bb-callouts-layer {
     display: none;
   }

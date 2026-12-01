@@ -1,4 +1,5 @@
-export const PUBLIC_URL_PLACEHOLDER = 'https://your-aotms-domain.com';
+export const PUBLIC_URL_PLACEHOLDER = 'https://aotms.vercel.app';
+export const VERIFIED_DEPLOYED_URL = 'https://aotms.vercel.app';
 
 const PRIVATE_IPV4_RE =
   /^(10\.\d{1,3}\.\d{1,3}\.\d{1,3}|127\.\d{1,3}\.\d{1,3}\.\d{1,3}|169\.254\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(1[6-9]|2\d|3[0-1])\.\d{1,3}\.\d{1,3})$/;
@@ -53,6 +54,10 @@ export function resolveDeployedSiteUrl(customUrl = '') {
     const base = import.meta.env.BASE_URL || '/';
     const resolved = new URL(base, window.location.origin).toString();
     return resolved.replace(/\/+$/, '');
+  }
+
+  if (isValidPublicHttpsUrl(VERIFIED_DEPLOYED_URL)) {
+    return VERIFIED_DEPLOYED_URL;
   }
 
   return null;
