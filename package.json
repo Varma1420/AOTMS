@@ -1,5 +1,5 @@
 {
-  "name": "biryani-box",
+  "name": "aotms",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "frames": "node scripts/build-frames.mjs"
+    "frames": "node scripts/build-frames.mjs",
+    "qr": "node scripts/generate-qr.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

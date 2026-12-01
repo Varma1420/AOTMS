@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Check, Plus, Minus, ArrowRight, ShoppingBag } from 'lucide-react';
 import { MENU_CATEGORIES, MENU_ITEMS } from '../data/biryaniData';
+import { assetUrl } from '../config/siteConfig';
 
 export default function MenuSection({
   cart,
@@ -100,12 +101,12 @@ export default function MenuSection({
               <article key={item.id} className="bb-menu-card">
                 <div className="bb-menu-thumb">
                   <img
-                    src={item.image}
+                    src={assetUrl(item.image)}
                     alt={item.name}
                     loading="lazy"
                     decoding="async"
                     onError={(e) => {
-                      e.currentTarget.src = '/frames/desktop/frame_000.webp';
+                      e.currentTarget.src = assetUrl('frames/desktop/frame_000.webp');
                     }}
                   />
                   <span className={`bb-diet-badge is-${item.diet}`} title={item.diet === 'veg' ? 'Vegetarian' : 'Non-Vegetarian'}>

@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowDown, ArrowRight } from 'lucide-react';
 import { EXPLODED_CALLOUTS, SCROLL_BEATS } from '../data/biryaniData';
+import { assetUrl } from '../config/siteConfig';
 
 const DESKTOP_FRAMES = 145;
 const MOBILE_FRAMES = 73;
@@ -94,10 +95,10 @@ export default function ScrollytellingStage({ onOrderNow, onExploreMenu }) {
   }, []);
 
   const totalFrames = deviceConfig.isMobile ? MOBILE_FRAMES : DESKTOP_FRAMES;
-  const basePath = deviceConfig.isMobile ? '/frames/mobile' : '/frames/desktop';
+  const basePath = deviceConfig.isMobile ? 'frames/mobile' : 'frames/desktop';
 
   const frameUrl = (index) =>
-    `${basePath}/frame_${String(clamp(index, 0, totalFrames - 1)).padStart(3, '0')}.webp`;
+    assetUrl(`${basePath}/frame_${String(clamp(index, 0, totalFrames - 1)).padStart(3, '0')}.webp`);
 
   // Progressive prioritized preloader
   useEffect(() => {
